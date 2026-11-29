@@ -2,11 +2,13 @@
 title: Rene F. Kizilcec
 url: https://rene.kizilcec.com
 headshot: /assets/img/rene-bw.jpg   # alternative: /assets/img/rene-2023-bw.jpg
-roles:   # shown at the top of the About page
-  - {text_before: "Associate Professor, ", link: "Department of Information Science", url: "https://infosci.cornell.edu/", text_after: ", Cornell"}
-  - {text_before: "Director, ", link: "Future of Learning Lab", url: "https://learning.cis.cornell.edu/", text_after: ""}
-  - {text_before: "Principal Investigator, ", link: "National Tutoring Observatory", url: "https://nationaltutoringobservatory.org/", text_after: ""}
-  - {text_before: "Faculty Director, ", link: "AI-Ready Workforce Initiative", url: "https://ai-ready-workforce.ai.cornell.edu/", text_after: ""}
+role:   # the one role line under the name (lab and initiative roles are in the bio and cards)
+  {text_before: "Associate Professor, ", link: "Department of Information Science", url: "https://infosci.cornell.edu/", text_after: ", Cornell University"}
+nav:    # row of links under the lead statement
+  - {label: Research, url: "/#research"}
+  - {label: Publications, url: "/publications/"}
+  - {label: Teaching, url: "/#teaching"}
+  - {label: CV, url: "/cv/Kizilcec_CV.pdf"}
 fellowships:
   - Alfred P. Sloan Research Fellow 2024–26
   - Jacobs Foundation Research Fellow 2022–24
@@ -22,10 +24,10 @@ social:   # icons in the header; add Bluesky etc. here
   - {name: Twitter, icon: twitter, url: "https://twitter.com/whynotyet"}
 header_image: /wp-content/uploads/2019/02/2016_0092_034_select.jpg
 
-lede: >-
-  I study how people learn with technology, and how to make that learning work
-  for everyone. My lab builds and tests AI tutors, learning analytics, and
-  behavioral interventions in real classrooms and online programs.
+lede: >-   # shown beside the portrait on the home page
+  I study how people learn with AI, and how we can tell when it actually helps.
+  My group builds and tests tutors, assessments, and work simulations in schools,
+  universities, and workplaces.
 
 bio_short: >-
   Rene Kizilcec is an Associate Professor of Information Science at Cornell University, where he
@@ -52,6 +54,47 @@ bio:
     Bessel Research Award. He served as General Chair of ACM Learning at Scale and as Steering Committee
     Chair of the 2026 Festival of Learning. He holds a B.A. in Philosophy and Economics from University
     College London and an M.Sc. in Statistics and Ph.D. in Communication from Stanford.
+
+# "Featured work" at the top of the home page: three items, each with a one-line takeaway and one action link.
+featured:
+  - kicker: Science, 2026
+    title: Generative AI use and misuse call for assessment reform in higher education
+    takeaway: >-
+      Student use of generative AI is now widespread and uneven across fields, so there is no single
+      AI-proof assessment; we make the case for redesigning assessment discipline by discipline.
+    action: Read the paper
+    url: https://doi.org/10.1126/science.aec5115
+  - kicker: Open-source tool · National Tutoring Observatory
+    title: Sandpiper
+    takeaway: >-
+      Code tutoring transcripts with your own codebook, run LLM annotators at scale, and check
+      them against human labels before you trust the results.
+    action: Explore the tool
+    url: https://github.com/National-Tutoring-Observatory/sandpiper
+  # Swap in the AI Fluency Arenas sample task (action: See a sample task) once it is public.
+  - kicker: Work simulations · AI-Ready Workforce Initiative
+    title: Measuring AI-ready work through what people do
+    takeaway: >-
+      Case-based simulations that measure AI fluency, relational fluency, and adaptive flexibility
+      from behavior on realistic tasks, not from self-report.
+    action: See how the simulations work
+    url: https://ai-ready-workforce.ai.cornell.edu/#practices
+
+# "Get involved" boxes on the home page
+get_involved:
+  - title: For students
+    text: >-
+      I advise projects that build and test AI tutors and conversational learning tools, analyze large
+      tutoring and classroom dialogue datasets, and measure skills like AI fluency through simulations
+      and field experiments. I'm looking for PhD students for Fall 2027.
+    links:
+      - {label: Apply to the Cornell Information Science PhD program, url: "https://infosci.cornell.edu/phd/admissions"}
+  - title: Work with us
+    text: >-
+      We partner with organizations that want rigorous evidence on what works.
+    links:
+      - {label: "Tutoring providers: the National Tutoring Observatory", url: "https://nationaltutoringobservatory.org/"}
+      - {label: "Employers: the AI-Ready Workforce Initiative", url: "https://ai-ready-workforce.ai.cornell.edu/partners/"}
 
 projects:   # cards on the home page, each linking out
   - name: Future of Learning Lab
@@ -88,23 +131,25 @@ selected_publications:
       - Cultural bias and cultural alignment of large language models
       - Evaluating a Learned Admission-Prediction Model as a Replacement for Standardized Tests in College Admissions
 
-news:
-  - date: 2026
-    text: Opening keynote at [ASCILITE 2026](https://www.2026conference.ascilite.org/) in Brisbane, “Worth Showing Up For,” plus a hands-on workshop on analyzing educational discourse at scale with [Sandpiper](https://nationaltutoringobservatory.org/).
-  - date: 2026
+news:   # newest first; date as "Mon YYYY"
+  - date: Nov 2026
+    text: Opening keynote at [ASCILITE 2026](https://2026conference.ascilite.org/) in Brisbane, “Worth Showing Up For,” plus a hands-on workshop on analyzing educational discourse at scale with [Sandpiper](https://github.com/National-Tutoring-Observatory/sandpiper).
+  - date: Nov 2026
+    text: Two papers accepted at LAK27 in Recife — a full paper led by Bakhtawar Ahtisham on [how guided AI tutors resolve student impasses](https://arxiv.org/abs/2609.38346), and a short paper led by Clayton Cohn showing that [agreement among LLMs is not evidence of validity](https://arxiv.org/abs/2610.08703).
+  - date: Nov 2026
     text: New paper accepted in *ACM Transactions on Computing Education* on social cue and role model interventions for women’s persistence in online computer science.
-  - date: 2026
+  - date: Nov 2026
     text: New paper accepted in *JMIR Formative Research* on implementing MedSimAI for clinical skills practice in medical school, led by Flora Wong.
-  - date: 2026
+  - date: Nov 2026
     text: Spoke at the [Global HR Forum 2026](https://krivet.re.kr/eng/sub.do?menuSn=55) in Seoul.
-  - date: 2026
+  - date: Oct 2026
     text: Visiting the University of Technology Sydney through January 2027, with invited talks at the University of Sydney’s School of Computer Science and Business School.
-  - date: 2026
-    text: Received the [Friedrich Wilhelm Bessel Research Award](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/friedrich-wilhelm-bessel-research-award) from the Alexander von Humboldt Foundation.
-  - date: 2026
+  - date: Sep 2026
     text: Co-leading the [CIFAR Horizon Network](https://cifar.ca/next-generation/horizon-networks/) "Learning through Conversation".
-  - date: 2026
+  - date: May 2026
     text: '[New paper in *Science*](https://news.cornell.edu/stories/2026/05/widespread-ai-misuse-means-higher-ed-must-rethink-assessment) with Igor Chirikov and Ivan Smirnov on generative AI use and misuse and the case for assessment reform.'
+  - date: May 2026
+    text: Received the [Friedrich Wilhelm Bessel Research Award](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/friedrich-wilhelm-bessel-research-award) from the Alexander von Humboldt Foundation.
 
 course_descriptions:
   INFO 1170/5170:

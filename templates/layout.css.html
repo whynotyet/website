@@ -1,0 +1,58 @@
+<style>
+/* Front-door layout: lead (portrait + name, role, statement, nav) across the top, then sidebar | main.
+   On phones the order is lead -> main -> sidebar, so the research comes before contact details.
+   These rules sit on top of assets/css/site.css. */
+.wrap { display: grid; grid-template-columns: 260px minmax(0, 720px); grid-template-areas: "lead lead" "side main" "side foot";
+        column-gap: 64px; row-gap: 48px; justify-content: center; align-items: start; }
+.lead { grid-area: lead; display: grid; grid-template-columns: 260px minmax(0, 1fr); column-gap: 64px; align-items: center; }
+.lead .pic { display: block; line-height: 0; }
+.lead-text { display: flex; flex-direction: column; gap: 8px; }
+.lead .name { margin: 0; font-size: 30px; }
+.role { margin: 0; font-family: Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.5; color: #4a4a4a; }
+.lede { margin: 10px 0 4px; font-size: 21px; line-height: 1.5; color: var(--ink); max-width: 34em; }
+.sitenav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin-top: 6px;
+           font-family: Inter, system-ui, sans-serif; font-size: 15px; font-weight: 600; }
+.sitenav .sep { color: #b5b5b5; font-weight: 400; }
+.side { grid-area: side; flex: none; max-width: none; }
+.main { grid-area: main; flex: none; max-width: none; }
+.foot { grid-area: foot; }
+
+.featured { list-style: none; margin: 0; padding: 0; border-top: 1px solid #ececec; }
+.feat { padding: 18px 0 20px; border-bottom: 1px solid #ececec; }
+.kicker { margin: 0 0 4px !important; font-family: Inter, system-ui, sans-serif; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.ftitle { margin: 0 0 6px; font-size: 19px; font-weight: 600; line-height: 1.35; color: var(--ink); }
+.takeaway { margin: 0 0 8px !important; font-size: 16px; color: #333; }
+.action { font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 600; }
+.action::after { content: "\00a0\2192"; }
+
+.involve { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.box { border: 1px solid #e0e0e0; border-radius: 8px; padding: 16px 18px 18px; }
+.box h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; color: var(--ink); }
+.box p { margin: 0 0 12px !important; font-size: 15.5px; line-height: 1.55; color: #444; }
+.box ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px;
+          font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.45; }
+.box li a::after { content: "\00a0\2192"; }
+
+@media (max-width: 860px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); grid-template-areas: "lead" "main" "side" "foot"; row-gap: 40px; padding: 28px 20px 56px; }
+  .lead { grid-template-columns: 84px minmax(0, 1fr); grid-template-areas: "pic name" "pic role" "lede lede" "nav nav"; column-gap: 16px; row-gap: 2px; }
+  .lead-text { display: contents; }
+  .lead .pic { grid-area: pic; align-self: center; }
+  .lead .portrait { max-width: 84px; border-radius: 4px; }
+  .lead .name { grid-area: name; align-self: end; font-size: 23px; }
+  .role { grid-area: role; align-self: start; font-size: 13.5px; }
+  .lede { grid-area: lede; margin-top: 16px; font-size: 18.5px; }
+  .sitenav { grid-area: nav; margin-top: 8px; }
+  .side { border-top: 1px solid var(--rule); padding-top: 24px; }
+  .side .contact { border-top: 0; padding-top: 0; }
+}
+@media (max-width: 600px) {
+  .projects { gap: 12px; }
+  .project { flex-direction: row; align-items: stretch; }
+  .project .logo { flex: 0 0 132px; height: auto; min-height: 84px; padding: 12px; border-bottom: 0; border-right: 1px solid #e0e0e0; }
+  .project .logo img { max-height: 44px; }
+  .project .logo .mark { height: 40px; }
+  .project .logo-text { font-size: 13px; }
+  .project .blurb { align-self: center; padding: 12px 14px; }
+}
+</style>

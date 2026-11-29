@@ -1,10 +1,25 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="bio" id="about">
-  <h2>About</h2>
-  {% for para in site.bio %}<p>{{ para | md }}</p>{% endfor %}
-  <details><summary>Short bio, for introductions</summary><p>{{ site.bio_short | md }}</p></details>
+<section id="research">
+  <h2>Featured work</h2>
+  <ul class="featured">
+  {% for f in site.featured %}
+    <li class="feat">
+      <p class="kicker">{{ f.kicker }}</p>
+      <h3 class="ftitle">{{ f.title | md }}</h3>
+      <p class="takeaway">{{ f.takeaway | md }}</p>
+      <a class="action" href="{{ f.url | local }}">{{ f.action }}</a>
+    </li>
+  {% endfor %}
+  </ul>
 </section>
+
+{% if site.news %}
+<section id="news">
+  <h2>News</h2>
+  <ul class="news">{% for n in site.news[:10] %}<li><span class="date">{{ n.date }}</span><span>{{ n.text | md }}</span></li>{% endfor %}</ul>
+</section>
+{% endif %}
 
 <section id="projects">
   <h2>Lab and Major Initiatives</h2>
@@ -18,12 +33,26 @@
   </div>
 </section>
 
-{% if site.news %}
-<section id="news">
-  <h2>News</h2>
-  <ul class="news">{% for n in site.news[:8] %}<li><span class="date">{{ n.date }}</span><span>{{ n.text | md }}</span></li>{% endfor %}</ul>
+{% if site.get_involved %}
+<section id="get-involved">
+  <h2>Get involved</h2>
+  <div class="involve">
+  {% for g in site.get_involved %}
+    <div class="box">
+      <h3>{{ g.title }}</h3>
+      <p>{{ g.text | md }}</p>
+      <ul>{% for l in g.links %}<li><a href="{{ l.url | local }}">{{ l.label }}</a></li>{% endfor %}</ul>
+    </div>
+  {% endfor %}
+  </div>
 </section>
 {% endif %}
+
+<section class="bio" id="about">
+  <h2>About</h2>
+  {% for para in site.bio %}<p>{{ para | md }}</p>{% endfor %}
+  <details><summary>Short bio, for introductions</summary><p>{{ site.bio_short | md }}</p></details>
+</section>
 
 <section id="publications">
   <h2>Selected publications</h2>

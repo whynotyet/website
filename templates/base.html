@@ -4,26 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if title %}{{ title }} | {% endif %}Rene F. Kizilcec</title>
-<meta name="description" content="{{ site.bio_short[:155] }}">
+<meta name="description" content="{{ site.lede[:155] }}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ base }}/assets/css/site.css">
+{% include "layout.css.html" %}
 </head>
 <body>
 <div class="wrap">
+  <header class="lead{% if hero %} hero{% endif %}">
+    <a class="pic" href="{{ base }}/"><img class="portrait" src="{{ site.headshot|local }}" alt="Portrait of Rene Kizilcec"></a>
+    <div class="lead-text">
+      {% if hero %}<h1 class="name">{% else %}<p class="name">{% endif %}<a href="{{ base }}/">Rene F. Kizilcec, Ph.D.</a>{% if hero %}</h1>{% else %}</p>{% endif %}
+      <p class="role">{{ site.role.text_before }}<a href="{{ site.role.url }}">{{ site.role.link }}</a>{{ site.role.text_after }}</p>
+      {% if hero %}<p class="lede">{{ site.lede }}</p>{% endif %}
+      <nav class="sitenav" aria-label="Site">{% for n in site.nav %}{% if not loop.first %}<span class="sep" aria-hidden="true">·</span>{% endif %}<a href="{{ base }}{{ n.url }}">{{ n.label }}</a>{% endfor %}</nav>
+    </div>
+  </header>
   <aside class="side">
-    <a href="{{ base }}/"><img class="portrait" src="{{ site.headshot|local }}" alt="Portrait of Rene Kizilcec"></a>
-    <h1 class="name"><a href="{{ base }}/">Rene F. Kizilcec, Ph.D.</a></h1>
-    <p class="roles">{% for r in site.roles %}{{ r.text_before }}<a href="{{ r.url }}">{{ r.link }}</a>{{ r.text_after }}<br>{% endfor %}</p>
     <p class="fellows">{% for f in site.fellowships %}{{ f }}<br>{% endfor %}</p>
-    <a class="cv" href="{{ base }}/cv/Kizilcec_CV.pdf">Curriculum Vitae (PDF)</a>
     <p class="contact"><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{{ site.office | replace(", 127", "<br>127") | safe }}</p>
     <nav class="profiles" aria-label="Profiles">{% for s in site.social %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</nav>
   </aside>
   <main class="main" id="content">
 {% block content %}{% endblock %}
-    <footer class="foot">Updated {{ updated }}</footer>
   </main>
+  <footer class="foot">Updated {{ updated }}</footer>
 </div>
 </body>
 </html>
