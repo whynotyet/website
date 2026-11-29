@@ -1,12 +1,16 @@
 courses:
-- title: AI in Organizations
-  code: INFO 1170/5170
+- title: Everyday AI
+  code: INFO 1720
   institution: Cornell
-  offered: Fall 2025
+  offered: Spring 2027 (with Lisa Huang)
 - title: Learning Analytics
   code: INFO 4100/5101
   institution: Cornell
   offered: Fall 2019, Spring 2019, Fall 2020, Fall 2021, Fall 2022, Spring 2024, Spring 2025, Spring 2026
+- title: AI in Organizations
+  code: INFO 1170/5170
+  institution: Cornell
+  offered: Fall 2025
 - title: Behavioral Science Interventions
   code: COMM/INFO 4800
   institution: Cornell
