@@ -9,9 +9,6 @@ nav:    # row of links under the lead statement
   - {label: Publications, url: "/publications/"}
   - {label: Teaching, url: "/#teaching"}
   - {label: CV, url: "/cv/Kizilcec_CV.pdf"}
-fellowships:
-  - Alfred P. Sloan Research Fellow 2024–26
-  - Jacobs Foundation Research Fellow 2022–24
 email: kizilcec@cornell.edu
 office: CIS Building Room 363, 127 Hoy Rd., Ithaca, NY 14853
 scholar: https://scholar.google.com/citations?user=l3ZT5GkAAAAJ
@@ -25,9 +22,8 @@ social:   # icons in the header; add Bluesky etc. here
 header_image: /wp-content/uploads/2019/02/2016_0092_034_select.jpg
 
 lede: >-   # shown beside the portrait on the home page
-  I study how people learn with AI, and how we can tell when it actually helps.
-  My group builds and tests tutors, assessments, and work simulations in schools,
-  universities, and workplaces.
+  I study how people learn and teach with technology. My group builds and evaluates AI tutors,
+  assessments, and open-source tools in schools, universities, and workplaces.
 
 bio_short: >-
   Rene Kizilcec is an Associate Professor of Information Science at Cornell University, where he
@@ -69,16 +65,15 @@ featured:
     takeaway: >-
       Code tutoring transcripts with your own codebook, run LLM annotators at scale, and check
       them against human labels before you trust the results.
-    action: Explore the tool
+    action: Explore our open annotation tool
     url: https://github.com/National-Tutoring-Observatory/sandpiper
-  # Swap in the AI Fluency Arenas sample task (action: See a sample task) once it is public.
-  - kicker: Work simulations · AI-Ready Workforce Initiative
-    title: Measuring AI-ready work through what people do
+  - kicker: New course · Spring 2027
+    title: "Everyday AI (INFO 1720)"
     takeaway: >-
-      Case-based simulations that measure AI fluency, relational fluency, and adaptive flexibility
-      from behavior on realistic tasks, not from self-report.
-    action: See how the simulations work
-    url: https://ai-ready-workforce.ai.cornell.edu/#practices
+      A course open to every Cornell major on how chatbots and AI agents work, where they fail,
+      and how to use them well, including building your own tools with AI coding agents.
+    action: An applied introduction to AI for Cornell students
+    url: https://bowers.cornell.edu/info-1720-introduction-to-applied-ai
 
 # "Get involved" boxes on the home page
 get_involved:
@@ -96,7 +91,7 @@ get_involved:
       - {label: "Tutoring providers: the National Tutoring Observatory", url: "https://nationaltutoringobservatory.org/"}
       - {label: "Employers: the AI-Ready Workforce Initiative", url: "https://ai-ready-workforce.ai.cornell.edu/partners/"}
 
-projects:   # cards on the home page, each linking out
+projects:   # sidebar list under the portrait (labs and major initiatives), each linking out
   - name: Future of Learning Lab
     url: https://learning.cis.cornell.edu/
     logo: /assets/img/lab-logo.png
@@ -152,6 +147,13 @@ news:   # newest first; date as "Mon YYYY"
     text: Received the [Friedrich Wilhelm Bessel Research Award](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/friedrich-wilhelm-bessel-research-award) from the Alexander von Humboldt Foundation.
 
 course_descriptions:
+  INFO 1720:
+    text: >-
+      An introduction to applied AI for students in any major. Students learn how modern systems such
+      as chatbots, AI agents, and image generators work; examine their risks and societal effects, from
+      misinformation and bias to privacy and the concentration of power; and practice using AI
+      responsibly in their studies and research, including building custom software with AI coding agents.
+    after: "[Course page](https://bowers.cornell.edu/info-1720-introduction-to-applied-ai)"
   INFO 1170/5170:
     text: >-
       Artificial intelligence (AI) is impacting how organizations operate, make decisions, and deliver value

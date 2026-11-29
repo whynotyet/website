@@ -21,18 +21,6 @@
 </section>
 {% endif %}
 
-<section id="projects">
-  <h2>Lab and Major Initiatives</h2>
-  <div class="projects">
-  {% for p in site.projects %}
-    <a class="project" href="{{ p.url }}">
-      <span class="logo">{% if p.logo_text %}<img src="{{ base }}{{ p.logo }}" alt="" class="mark"><span class="logo-text">{{ p.logo_text | safe }}</span>{% else %}<img src="{{ base }}{{ p.logo }}" alt="{{ p.name }}">{% endif %}</span>
-      <span class="blurb"><span class="pname">{{ p.name }}</span>{{ p.blurb }}</span>
-    </a>
-  {% endfor %}
-  </div>
-</section>
-
 {% if site.get_involved %}
 <section id="get-involved">
   <h2>Get involved</h2>

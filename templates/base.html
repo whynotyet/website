@@ -22,7 +22,17 @@
     </div>
   </header>
   <aside class="side">
-    <p class="fellows">{% for f in site.fellowships %}{{ f }}<br>{% endfor %}</p>
+    <section class="initiatives" aria-labelledby="initiatives-h">
+      <h2 id="initiatives-h">Lab and Major Initiatives</h2>
+      <div class="projects">
+      {% for p in site.projects %}
+        <a class="project" href="{{ p.url }}">
+          <span class="logo">{% if p.logo_text %}<img src="{{ base }}{{ p.logo }}" alt="" class="mark"><span class="logo-text">{{ p.logo_text | safe }}</span>{% else %}<img src="{{ base }}{{ p.logo }}" alt="{{ p.name }}">{% endif %}</span>
+          <span class="blurb"><span class="pname">{{ p.name }}</span>{{ p.blurb }}</span>
+        </a>
+      {% endfor %}
+      </div>
+    </section>
     <p class="contact"><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{{ site.office | replace(", 127", "<br>127") | safe }}</p>
     <nav class="profiles" aria-label="Profiles">{% for s in site.social %}<a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</nav>
   </aside>

@@ -25,6 +25,15 @@
 .action { font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 600; }
 .action::after { content: "\00a0\2192"; }
 
+/* Labs and initiatives: stacked logo tiles in the sidebar, under the portrait column */
+.initiatives h2 { margin-bottom: 10px; }
+.side .projects { display: flex; flex-direction: column; gap: 10px; }
+.side .project .logo { height: 72px; padding: 10px 14px; }
+.side .project .logo img { max-height: 40px; }
+.side .project .logo .mark { height: 40px; }
+.side .project .logo-text { font-size: 13.5px; }
+.side .project .blurb { padding: 9px 12px 11px; font-size: 13.5px; line-height: 1.45; }
+
 .involve { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
 .box { border: 1px solid #e0e0e0; border-radius: 8px; padding: 16px 18px 18px; }
 .box h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; color: var(--ink); }
@@ -44,7 +53,7 @@
   .lede { grid-area: lede; margin-top: 16px; font-size: 18.5px; }
   .sitenav { grid-area: nav; margin-top: 8px; }
   .side { border-top: 1px solid var(--rule); padding-top: 24px; }
-  .side .contact { border-top: 0; padding-top: 0; }
+  .side .contact { border-top: 1px solid var(--rule); padding-top: 14px; }
 }
 @media (max-width: 600px) {
   .projects { gap: 12px; }
