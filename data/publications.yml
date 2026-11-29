@@ -3,7 +3,7 @@
   authors: Chirikov, I., Smirnov, I., & Kizilcec, R. F.
   title: Generative AI use and misuse call for assessment reform in higher education
   venue: Science, 392(6800), 818–820.
-  url: https://www.semanticscholar.org/paper/469338ac03e0be0d1abedb152aebe6caacbfd896
+  url: https://doi.org/10.1126/science.aec5115
   cite: Chirikov, I., Smirnov, I., & Kizilcec, R. F. (2026). Generative AI use and misuse call for assessment reform in higher education. Science, 392(6800), 818–820.
 - type: science
   year: 2025
@@ -370,6 +370,20 @@
   venue: '*Frontiers in Human Neuroscience, 8*(944).'
   pdf: /wp-content/uploads/2013/02/aymerich2014relationship.pdf
   cite: Aymerich-Franch, L., Kizilcec, R. F., & Bailenson, J. N. (2014). The Relationship between Virtual Self Similarity and Social Anxiety. *Frontiers in Human Neuroscience, 8*(944).
+- type: conference
+  year: forthcoming
+  authors: Ahtisham, B., Vanacore, K., Napoli, A., Arens, J., Ionova, K., Cohn, C., Salehi, S., & Kizilcec, R. F.
+  title: Examining variation in how guided AI tutors resolve student impasses
+  venue: In *Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).*
+  url: https://arxiv.org/abs/2609.38346
+  cite: 'Ahtisham, B., Vanacore, K., Napoli, A., Arens, J., Ionova, K., Cohn, C., Salehi, S., & Kizilcec, R. F. (forthcoming). Examining variation in how guided AI tutors resolve student impasses. In *Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).*'
+- type: conference
+  year: forthcoming
+  authors: Cohn, C., Fonteles, J., Vanacore, K., Mazza, G., Crawford, C., Hooper, T., Biswas, G., & Kizilcec, R. F.
+  title: 'Agreement is not validity: Cross-model LLM consensus in diagnosing student failure modes in K–12 math tutoring dialogue'
+  venue: In *Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Short paper.
+  url: https://arxiv.org/abs/2610.08703
+  cite: 'Cohn, C., Fonteles, J., Vanacore, K., Mazza, G., Crawford, C., Hooper, T., Biswas, G., & Kizilcec, R. F. (forthcoming). Agreement is not validity: Cross-model LLM consensus in diagnosing student failure modes in K–12 math tutoring dialogue. In *Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Short paper.'
 - type: conference
   year: 2026
   authors: Luca Focsan, C., Abijuru Kamikazi, M. C., Thompson, T., St. John, J., Vanacore, K. P., Thomas, D. R., Koedinger, K. R., & Kizilcec, R. F.
