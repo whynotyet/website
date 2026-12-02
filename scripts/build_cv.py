@@ -119,7 +119,9 @@ p = doc.add_paragraph(); p.alignment = 1
 r = p.add_run(prof["name"].upper()); r.bold = True; r.font.size = Pt(16)
 p = doc.add_paragraph(); p.alignment = 1
 add_md(p, " · ".join(prof["address"]) + "\n", size=10)
-add_md(p, prof["email"] + " · " + " · ".join(prof["websites"]) + " · ORCID " + prof["orcid"], size=10)
+# email and ORCID on one line, the websites on the next (non-breaking spaces keep each item whole)
+add_md(p, prof["email"] + " · ORCID\u00a0" + prof["orcid"].replace("-", "\u2011") + "\n", size=10)
+add_md(p, " · ".join(prof["websites"]), size=10)
 
 heading("Employment")
 for e in prof["employment"]:
