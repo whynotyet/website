@@ -1,4 +1,13 @@
 - year: '2026'
+  text: 'Gates Foundation and Chan Zuckerberg Initiative, “Phase 2: National Tutoring Observatory” (3 years, $7,245,461 from the Gates Foundation; PI Rene Kizilcec, Co-PIs Rachel Slama, Kirk Vanacore)'
+  amount: $7,245,461
+- year: '2026'
+  text: 'Cornell AI Initiative and Office of the Vice Provost for Research, AI & Society Seed Grant (Tier 2), “AI Fluency at Work: Developing and Validating Work-Based Simulations for the AI-Powered Labor Market” (1 year, $65,000; PI Rene Kizilcec; Co-PIs Rachel Slama, Philipp Kircher, JR Keller, Michele Belot, Bruce Tracey, Haocheng Zhang, Jinsook Lee)'
+  amount: $65,000
+- year: '2026'
+  text: 'Cornell AI Initiative and Office of the Vice Provost for Research, AI & Society Seed Grant (Tier 2), “Utilization of AI in Cornell’s Workforce: The Implications of AI Rollouts for Workers, Their Work, and Their Employer” (1 year, $65,000; Merrick Osborne, Ariel Avgar, Rene Kizilcec, Virginia Doellgast, Brian Lucas, Adam Seth Litwin, Anne DeCecco, Zoë West, Rachel Slama)'
+  amount: $65,000
+- year: '2026'
   text: Gates Foundation, “Annotating Educational Public Resources for Assessment Developers” (1 year, $393,000; PI Rene Kizilcec)
   amount: $393,000
 - year: '2026'

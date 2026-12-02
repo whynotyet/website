@@ -385,6 +385,12 @@
   url: https://arxiv.org/abs/2610.08703
   cite: 'Cohn, C., Fonteles, J., Vanacore, K., Mazza, G., Crawford, C., Hooper, T., Biswas, G., & Kizilcec, R. F. (forthcoming). Agreement is not validity: Cross-model LLM consensus in diagnosing student failure modes in K–12 math tutoring dialogue. In *Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Short paper.'
 - type: conference
+  year: forthcoming
+  authors: Tao, Y., Zhang, H., & Kizilcec, R. F.
+  title: Designing and evaluating an AI-assisted grading and formative feedback workflow in a large data science course
+  venue: In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Practitioner report.
+  cite: 'Tao, Y., Zhang, H., & Kizilcec, R. F. (forthcoming). Designing and evaluating an AI-assisted grading and formative feedback workflow in a large data science course. In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Practitioner report.'
+- type: conference
   year: 2026
   authors: Luca Focsan, C., Abijuru Kamikazi, M. C., Thompson, T., St. John, J., Vanacore, K. P., Thomas, D. R., Koedinger, K. R., & Kizilcec, R. F.
   title: Does the TalkMoves codebook generalize to one-on-one tutoring and multimodal interaction?
