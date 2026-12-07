@@ -1,3 +1,10 @@
+- type: preprint
+  year: 2026
+  authors: Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A.
+  title: 'From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and engagement'
+  venue: '*arXiv preprint* arXiv:2610.07483.'
+  url: https://arxiv.org/abs/2610.07483
+  cite: 'Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A. (2026). From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and engagement. *arXiv preprint* arXiv:2610.07483.'
 - type: science
   year: 2026
   authors: Chirikov, I., Smirnov, I., & Kizilcec, R. F.

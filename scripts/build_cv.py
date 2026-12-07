@@ -150,6 +150,7 @@ LABELS = [
     ("chapter", "Book Chapters"),
     ("special_issue", "Edited Special Issues"),
     ("commentary", "Peer-Reviewed Commentaries and Policy Briefs"),
+    ("preprint", "Preprints (Not Yet Peer-Reviewed)"),
 ]
 pubs = load("publications")
 for key, label in LABELS:
