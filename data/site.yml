@@ -127,6 +127,8 @@ selected_publications:
       - Evaluating a Learned Admission-Prediction Model as a Replacement for Standardized Tests in College Admissions
 
 news:   # newest first; date as "Mon YYYY"
+  - date: Dec 2026
+    text: The [National Tutoring Observatory](https://nationaltutoringobservatory.org) begins Phase 2 with three years of new funding from the Gates Foundation and the Chan Zuckerberg Initiative.
   - date: Nov 2026
     text: Opening keynote at [ASCILITE 2026](https://2026conference.ascilite.org/) in Brisbane, “Worth Showing Up For,” plus a hands-on workshop on analyzing educational discourse at scale with [Sandpiper](https://github.com/National-Tutoring-Observatory/sandpiper).
   - date: Nov 2026

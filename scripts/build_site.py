@@ -68,6 +68,7 @@ TYPE_LABEL = {
     "science": "General science journals", "journal": "Journal articles",
     "conference": "Conference papers", "chapter": "Book chapters",
     "special_issue": "Edited special issues", "commentary": "Commentaries",
+    "preprint": "Preprints",
 }
 for p in pubs:
     p["type_label"] = TYPE_LABEL.get(p["type"], p["type"])
@@ -77,7 +78,10 @@ for p in pubs:
     p["cite_html"] = cite_html(p)
 pubs_sorted = sorted(pubs, key=lambda p: -p["sort_year"])  # stable: keeps CV order within year
 by_year = []
+preprints = [p for p in pubs_sorted if p["type"] == "preprint"]
 for p in pubs_sorted:
+    if p["type"] == "preprint":
+        continue
     if not by_year or by_year[-1][0] != p["year_label"]:
         by_year.append((p["year_label"], []))
     by_year[-1][1].append(p)
@@ -92,7 +96,7 @@ def by_year_desc(items):
 talks = load("talks")
 talks = {k: by_year_desc(v) for k, v in talks.items()}
 ctx = dict(
-    site=site, profile=profile, pubs=pubs_sorted, by_year=by_year,
+    site=site, profile=profile, pubs=pubs_sorted, by_year=by_year, preprints=preprints,
     type_labels=[(k, v) for k, v in TYPE_LABEL.items() if any(p["type"] == k for p in pubs)],
     awards=load("awards"), grants=load("grants"), talks=talks,
     teaching=load("teaching"), advising=load("advising"), service=load("service"),
