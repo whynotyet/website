@@ -66,7 +66,7 @@ featured:
       Code tutoring transcripts with your own codebook, run LLM annotators at scale, and check
       them against human labels before you trust the results.
     action: Explore our open annotation tool
-    url: https://github.com/National-Tutoring-Observatory/sandpiper
+    url: https://sandpiperresearch.org/
   - kicker: New course · Spring 2027
     title: "Everyday AI (INFO 1720)"
     takeaway: >-
@@ -130,7 +130,7 @@ news:   # newest first; date as "Mon YYYY"
   - date: Dec 2026
     text: The [National Tutoring Observatory](https://nationaltutoringobservatory.org) begins Phase 2 with three years of new funding from the Gates Foundation and the Chan Zuckerberg Initiative.
   - date: Nov 2026
-    text: Opening keynote at [ASCILITE 2026](https://2026conference.ascilite.org/) in Brisbane, “Worth Showing Up For,” plus a hands-on workshop on analyzing educational discourse at scale with [Sandpiper](https://github.com/National-Tutoring-Observatory/sandpiper).
+    text: Opening keynote at [ASCILITE 2026](https://2026conference.ascilite.org/) in Brisbane, “Worth Showing Up For,” plus a hands-on workshop on analyzing educational discourse at scale with [Sandpiper](https://sandpiperresearch.org/).
   - date: Nov 2026
     text: Two papers accepted at LAK27 in Recife — a full paper led by Bakhtawar Ahtisham on [how guided AI tutors resolve student impasses](https://arxiv.org/abs/2609.38346), and a short paper led by Clayton Cohn showing that [agreement among LLMs is not evidence of validity](https://arxiv.org/abs/2610.08703).
   - date: Nov 2026
