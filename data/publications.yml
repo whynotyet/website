@@ -12,6 +12,83 @@
   venue: '*arXiv preprint* arXiv:2610.07483.'
   url: https://arxiv.org/abs/2610.07483
   cite: 'Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A. (2026). From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and engagement. *arXiv preprint* arXiv:2610.07483.'
+- type: preprint
+  year: 2026
+  authors: He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K.
+  title: 'Experts rise where LLMs disagree: Using cross-model disagreement to target expert effort in LLM codebook revision for large-scale annotation'
+  venue: '*arXiv preprint* arXiv:2609.26926.'
+  url: https://arxiv.org/abs/2609.26926
+  cite: 'He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K. (2026). Experts rise where LLMs disagree: Using cross-model disagreement to target expert effort in LLM codebook revision for large-scale annotation. *arXiv preprint* arXiv:2609.26926.'
+- type: preprint
+  year: 2026
+  authors: Tao, Y., Meyer, J., & Kizilcec, R. F.
+  title: 'Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions?'
+  venue: '*arXiv preprint* arXiv:2609.23936.'
+  url: https://arxiv.org/abs/2609.23936
+  cite: 'Tao, Y., Meyer, J., & Kizilcec, R. F. (2026). Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions?. *arXiv preprint* arXiv:2609.23936.'
+- type: preprint
+  year: 2026
+  authors: Kizilcec, R. F., Vanacore, K., Zhou, Z., Pietrzak, D., Dias, J., Zhang, H., Ahtisham, B., Marland, J., Slama, R., Reich, J., & Koedinger, K.
+  title: 'Million Tutoring Moves (MTM): An open multimodal dataset for the science of tutoring'
+  venue: '*arXiv preprint* arXiv:2605.08092.'
+  url: https://arxiv.org/abs/2605.08092
+  cite: 'Kizilcec, R. F., Vanacore, K., Zhou, Z., Pietrzak, D., Dias, J., Zhang, H., Ahtisham, B., Marland, J., Slama, R., Reich, J., & Koedinger, K. (2026). Million Tutoring Moves (MTM): An open multimodal dataset for the science of tutoring. *arXiv preprint* arXiv:2605.08092.'
+- type: preprint
+  year: 2026
+  authors: Meyer, J., Köller, O., Jansen, T., Fleckenstein, J., Asher, M. W., Bichler, S., Brandl, L., Breitwieser, J., Cortina, K. S., Cukurova, M., Daumiller, M., Deininger, H., Fischer, F., Gašević, D., Grütter, J., Hilz, A., Jivet, I., Jovanović, J., Kizilcec, R. F., . . . Winstone, N.
+  title: 'The future of feedback: How can AI help transform feedback to be more engaging, effective, and scalable?'
+  venue: '*arXiv preprint* arXiv:2603.12463.'
+  url: https://arxiv.org/abs/2603.12463
+  cite: 'Meyer, J., Köller, O., Jansen, T., Fleckenstein, J., Asher, M. W., Bichler, S., Brandl, L., Breitwieser, J., Cortina, K. S., Cukurova, M., Daumiller, M., Deininger, H., Fischer, F., Gašević, D., Grütter, J., Hilz, A., Jivet, I., Jovanović, J., Kizilcec, R. F., . . . Winstone, N. (2026). The future of feedback: How can AI help transform feedback to be more engaging, effective, and scalable?. *arXiv preprint* arXiv:2603.12463.'
+- type: preprint
+  year: 2026
+  authors: Hedley, D., Pietrzak, D., Dias, J., Burden, I., Ahtisham, B., Zhou, Z., Vanacore, K., Marland, J., Slama, R., Reich, J., Koedinger, K., & Kizilcec, R. F.
+  title: 'Sandpiper: Orchestrated AI-annotation for educational discourse at scale'
+  venue: '*arXiv preprint* arXiv:2603.08406.'
+  url: https://arxiv.org/abs/2603.08406
+  cite: 'Hedley, D., Pietrzak, D., Dias, J., Burden, I., Ahtisham, B., Zhou, Z., Vanacore, K., Marland, J., Slama, R., Reich, J., Koedinger, K., & Kizilcec, R. F. (2026). Sandpiper: Orchestrated AI-annotation for educational discourse at scale. *arXiv preprint* arXiv:2603.08406.'
+- type: preprint
+  year: 2026
+  authors: Ahtisham, B., Vanacore, K., & Kizilcec, R. F.
+  title: 'Optimizing LLM annotation of classroom discourse through multi-agent orchestration'
+  venue: '*arXiv preprint* arXiv:2603.13353.'
+  url: https://arxiv.org/abs/2603.13353
+  cite: 'Ahtisham, B., Vanacore, K., & Kizilcec, R. F. (2026). Optimizing LLM annotation of classroom discourse through multi-agent orchestration. *arXiv preprint* arXiv:2603.13353.'
+- type: preprint
+  year: 2026
+  authors: Zhou, Z., Vanacore, K., Thompson, T., St John, J., & Kizilcec, R. F.
+  title: 'Tutor move taxonomy: A theory-aligned framework for analyzing instructional moves in tutoring'
+  venue: '*arXiv preprint* arXiv:2603.05778.'
+  url: https://arxiv.org/abs/2603.05778
+  cite: 'Zhou, Z., Vanacore, K., Thompson, T., St John, J., & Kizilcec, R. F. (2026). Tutor move taxonomy: A theory-aligned framework for analyzing instructional moves in tutoring. *arXiv preprint* arXiv:2603.05778.'
+- type: preprint
+  year: 2026
+  authors: Viberg, O., Cukurova, M., Kizilcec, R. F., Buckingham Shum, S., Demszky, D., Gašević, D., Jansen, T., Jivet, I., Jovanovic, J., Meyer, J., Murayama, K., Pardos, Z., Piech, C., Rummel, N., & Winstone, N. E.
+  title: 'Protecting and promoting human agency in education in the age of artificial intelligence'
+  venue: '*arXiv preprint* arXiv:2602.20014.'
+  url: https://arxiv.org/abs/2602.20014
+  cite: 'Viberg, O., Cukurova, M., Kizilcec, R. F., Buckingham Shum, S., Demszky, D., Gašević, D., Jansen, T., Jivet, I., Jovanovic, J., Meyer, J., Murayama, K., Pardos, Z., Piech, C., Rummel, N., & Winstone, N. E. (2026). Protecting and promoting human agency in education in the age of artificial intelligence. *arXiv preprint* arXiv:2602.20014.'
+- type: preprint
+  year: 2026
+  authors: Lee, J., Vanacore, K., Zhou, Z., Ahtisham, B., Grutter, J., & Kizilcec, R. F.
+  title: 'Codebook-injected dialogue segmentation for multi-utterance constructs annotation: LLM-assisted and gold-label-free evaluation'
+  venue: '*arXiv preprint* arXiv:2601.12061.'
+  url: https://arxiv.org/abs/2601.12061
+  cite: 'Lee, J., Vanacore, K., Zhou, Z., Ahtisham, B., Grutter, J., & Kizilcec, R. F. (2026). Codebook-injected dialogue segmentation for multi-utterance constructs annotation: LLM-assisted and gold-label-free evaluation. *arXiv preprint* arXiv:2601.12061.'
+- type: preprint
+  year: 2025
+  authors: Allen, S. E., Redish, A. D., & Kizilcec, R. F.
+  title: 'Fundamental mechanisms of human learning: Implications for research and practice in education'
+  venue: '*arXiv preprint* arXiv:2509.17202.'
+  url: https://arxiv.org/abs/2509.17202
+  cite: 'Allen, S. E., Redish, A. D., & Kizilcec, R. F. (2025). Fundamental mechanisms of human learning: Implications for research and practice in education. *arXiv preprint* arXiv:2509.17202.'
+- type: preprint
+  year: 2025
+  authors: Liu, C., Hoang, L., Stolman, A., Kizilcec, R. F., & Wu, B.
+  title: 'Investigating student interaction patterns with large language model-powered course assistants in computer science courses'
+  venue: '*arXiv preprint* arXiv:2509.08862.'
+  url: https://arxiv.org/abs/2509.08862
+  cite: 'Liu, C., Hoang, L., Stolman, A., Kizilcec, R. F., & Wu, B. (2025). Investigating student interaction patterns with large language model-powered course assistants in computer science courses. *arXiv preprint* arXiv:2509.08862.'
 - type: science
   year: 2026
   authors: Chirikov, I., Smirnov, I., & Kizilcec, R. F.
@@ -141,6 +218,13 @@
   note: Honorable Mention Award
   url: https://www.semanticscholar.org/paper/a32e5e7517972a21fb9c9da7ebf54331de493b55
   cite: Dennison, D. V., Ahtisham, B., Chourasia, K., Arora, N., Singh, R., Kizilcec, R. F., Nambi, A., Ganu, T., & Vashistha, A. (2026). Teacher-AI collaboration for curating and customizing lesson plans in low-resource schools. *Computer Supported Cooperative Work (CSCW).*
+- type: journal
+  year: 2026
+  authors: Barthakur, A., Viberg, O., Kizilcec, R. F., Baker, R. S., & Dawson, S.
+  title: 'Advancing 21st-century professional competencies with learning analytics in the age of generative AI'
+  venue: '*Journal of Learning Analytics, 13*, 1–6.'
+  url: https://doi.org/10.18608/jla.2026.9743
+  cite: 'Barthakur, A., Viberg, O., Kizilcec, R. F., Baker, R. S., & Dawson, S. (2026). Advancing 21st-century professional competencies with learning analytics in the age of generative AI. *Journal of Learning Analytics, 13*, 1–6.'
 - type: journal
   year: 2025
   authors: Li, Y., Kizilcec, R. F., Cho, J. Y., & Krasny, M. E.
@@ -406,6 +490,39 @@
   title: Designing and evaluating an AI-assisted grading and formative feedback workflow in a large data science course
   venue: In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Practitioner report.
   cite: 'Tao, Y., Zhang, H., & Kizilcec, R. F. (forthcoming). Designing and evaluating an AI-assisted grading and formative feedback workflow in a large data science course. In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Practitioner report.'
+- type: conference
+  year: forthcoming
+  authors: Khatri, V., Hicke, Y., Preston, M., Vanacore, K., & Kizilcec, R. F.
+  title: 'What do medical students ask an AI clinical reasoning tutor?'
+  venue: 'In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Poster.'
+  cite: 'Khatri, V., Hicke, Y., Preston, M., Vanacore, K., & Kizilcec, R. F. (forthcoming). What do medical students ask an AI clinical reasoning tutor?. In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Poster.'
+- type: conference
+  year: forthcoming
+  authors: Li, F., Zhou, Z., Kizilcec, R. F., Vanacore, K., & Dong, B.
+  title: 'How human tutors respond to student moves: A lag sequential analysis of online mathematics tutoring'
+  venue: 'In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Poster.'
+  cite: 'Li, F., Zhou, Z., Kizilcec, R. F., Vanacore, K., & Dong, B. (forthcoming). How human tutors respond to student moves: A lag sequential analysis of online mathematics tutoring. In *Companion Proceedings of the 17th International Conference on Learning Analytics & Knowledge (LAK ’27).* Poster.'
+- type: conference
+  year: 2026
+  authors: Vanacore, K., Thomas, D. R., Smith, D., Groot, B., Reich, J., & Kizilcec, R. F.
+  title: 'A causal framework for estimating heterogeneous effects of on-demand tutoring'
+  venue: 'In *Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026)* (pp. 6–17).'
+  url: https://doi.org/10.5281/zenodo.21039738
+  cite: 'Vanacore, K., Thomas, D. R., Smith, D., Groot, B., Reich, J., & Kizilcec, R. F. (2026). A causal framework for estimating heterogeneous effects of on-demand tutoring. In *Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026)* (pp. 6–17).'
+- type: conference
+  year: 2026
+  authors: Ahtisham, B., Vanacore, K., Zhou, Z., Lee, J., & Kizilcec, R. F.
+  title: 'LLM reasoning predicts when models are right: Evidence from coding classroom discourse'
+  venue: 'In *Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026)* (pp. 143–154).'
+  url: https://doi.org/10.5281/zenodo.21039952
+  cite: 'Ahtisham, B., Vanacore, K., Zhou, Z., Lee, J., & Kizilcec, R. F. (2026). LLM reasoning predicts when models are right: Evidence from coding classroom discourse. In *Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026)* (pp. 143–154).'
+- type: conference
+  year: 2026
+  authors: Zhou, Z., Vanacore, K., Ahtisham, B., Lee, J., Pietrzak, D., Hedley, D., Dias, J., Shaw, C., Schäfer, R., & Kizilcec, R. F.
+  title: 'Utility-preserving de-identification for math tutoring: Investigating numeric ambiguity in the MathEd-PII benchmark dataset'
+  venue: 'In *Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026)* (pp. 365–375).'
+  url: https://doi.org/10.5281/zenodo.21039941
+  cite: 'Zhou, Z., Vanacore, K., Ahtisham, B., Lee, J., Pietrzak, D., Hedley, D., Dias, J., Shaw, C., Schäfer, R., & Kizilcec, R. F. (2026). Utility-preserving de-identification for math tutoring: Investigating numeric ambiguity in the MathEd-PII benchmark dataset. In *Proceedings of the 19th International Conference on Educational Data Mining (EDM 2026)* (pp. 365–375).'
 - type: conference
   year: 2026
   authors: Luca Focsan, C., Abijuru Kamikazi, M. C., Thompson, T., St. John, J., Vanacore, K. P., Thomas, D. R., Koedinger, K. R., & Kizilcec, R. F.
@@ -998,3 +1115,23 @@
   venue: '*Digital Promise and the International Society of the Learning Sciences.*'
   url: https://researchers.cdu.edu.au/en/publications/using-technology-to-foster-equitable-access-and-diverse-learning-
   cite: Kizilcec, R. F., Mason, J., McCarthy, K. S., Rodrigo, M. M. T., Rose, C. P. (2023). Using Technology to Foster Equitable Access and Diverse Learning Communities. *Digital Promise and the International Society of the Learning Sciences.*
+- type: abstract
+  year: forthcoming
+  authors: Brusalis, C. M., Zhang, H., Eskew, J. R., Finocchiaro, A., Dykhouse, G. L., Fu, M. C., Taylor, S. A., Dines, J. S., Ode, G. E., Dines, D. M., Gulotta, L. V., Lewis, N. A., Jr., & Kizilcec, R. F.
+  title: 'Patients’ independent review of MRI reports for rotator cuff tears leads to heightened perceptions of injury severity and role for surgery: A randomized, controlled survey experiment'
+  venue: 'E-poster at the *American Academy of Orthopaedic Surgeons (AAOS) Annual Meeting 2027*, Las Vegas, NV, and the *Arthroscopy Association of North America (AANA) Annual Meeting 2027*, Hollywood, FL.'
+  cite: 'Brusalis, C. M., Zhang, H., Eskew, J. R., Finocchiaro, A., Dykhouse, G. L., Fu, M. C., Taylor, S. A., Dines, J. S., Ode, G. E., Dines, D. M., Gulotta, L. V., Lewis, N. A., Jr., & Kizilcec, R. F. (forthcoming). Patients’ independent review of MRI reports for rotator cuff tears leads to heightened perceptions of injury severity and role for surgery: A randomized, controlled survey experiment. E-poster at the *American Academy of Orthopaedic Surgeons (AAOS) Annual Meeting 2027*, Las Vegas, NV, and the *Arthroscopy Association of North America (AANA) Annual Meeting 2027*, Hollywood, FL.'
+- type: abstract
+  year: 2026
+  authors: Allen, S. E., Simons, T. L., & Kizilcec, R. F.
+  title: 'Trust by design: Comparing uncertainty and impression management approaches to building cooperation'
+  venue: '*Academy of Management Proceedings*.'
+  url: https://doi.org/10.5465/AMPROC.2026.13202abstract
+  cite: 'Allen, S. E., Simons, T. L., & Kizilcec, R. F. (2026). Trust by design: Comparing uncertainty and impression management approaches to building cooperation. *Academy of Management Proceedings*.'
+- type: abstract
+  year: 2025
+  authors: Kim, H., Ye, Z.-B., & Kizilcec, R. F.
+  title: 'Degrees of doubt? An audit study of online degree discrimination in the labor market'
+  venue: '*Academy of Management Proceedings*.'
+  url: https://doi.org/10.5465/AMPROC.2025.18623abstract
+  cite: 'Kim, H., Ye, Z.-B., & Kizilcec, R. F. (2025). Degrees of doubt? An audit study of online degree discrimination in the labor market. *Academy of Management Proceedings*.'
