@@ -68,7 +68,7 @@ TYPE_LABEL = {
     "science": "General science journals", "journal": "Journal articles",
     "conference": "Conference papers", "chapter": "Book chapters",
     "special_issue": "Edited special issues", "commentary": "Commentaries",
-    "preprint": "Preprints",
+    "abstract": "Abstracts and posters", "preprint": "Preprints",
 }
 for p in pubs:
     p["type_label"] = TYPE_LABEL.get(p["type"], p["type"])
