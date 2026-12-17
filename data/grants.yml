@@ -1,6 +1,9 @@
 - year: '2026'
-  text: 'Gates Foundation and Chan Zuckerberg Initiative, “Phase 2: National Tutoring Observatory” (3 years, $7,245,461 total, incl. $500,000 from the Chan Zuckerberg Initiative/Learning Commons; PI Rene Kizilcec, Co-PIs Justin Reich, Ken Koedinger, Susannah Loeb, Rachel Slama, Kirk Vanacore)'
-  amount: $7,245,461
+  text: 'Gates Foundation, “Phase 2: National Tutoring Observatory” (3 years, $6,745,461; PI Rene Kizilcec, Co-PIs Justin Reich, Ken Koedinger, Susannah Loeb, Rachel Slama, Kirk Vanacore)'
+  amount: $6,745,461
+- year: '2026'
+  text: 'Chan Zuckerberg Initiative/Learning Commons (Learning Commons DAF, Silicon Valley Community Foundation), expansion of the Million Tutoring Moves dataset and development of a validated AI math tutoring benchmark ($500,000; PI Rene Kizilcec)'
+  amount: $500,000
 - year: '2026'
   text: 'National Science Foundation, AI Institute for Adult Learning and Online Education (AI-ALOE), “AI for Skilling, Upskilling, and Reskilling Adult Learners: From Online Education to Workplace Training” (5 years, $500,000 to Cornell; PI Ashok Goel (Georgia Tech); Senior Personnel and Cornell lead Rene Kizilcec)'
   amount: $500,000

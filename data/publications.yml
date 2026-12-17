@@ -1036,11 +1036,18 @@
   pdf: /wp-content/uploads/2013/07/Kizilcec_2013_CollaborativeLearningInGeographicallyDistributedAndIn-PersonGroups.pdf
   cite: Kizilcec, R. F. (2013). Collaborative Learning in Geographically Distributed and In-person Groups. In *Proceedings of the Conference on Artificial Intelligence in Education* (AIED).
 - type: chapter
-  year: forthcoming
-  authors: Kizilcec, R. F.
-  title: Higher Education
-  venue: In Tara Behrend (Ed.), *Human-Technology Partnerships at Work.* Cambridge Press.
-  cite: Kizilcec, R. F. (forthcoming). Higher Education. In Tara Behrend (Ed.), *Human-Technology Partnerships at Work.* Cambridge Press.
+  year: 2026
+  authors: Galvez, S. M. N., Lee, J., Alvero, A. J., Stewart, S., Kizilcec, R. F., & Desiderio, A.
+  title: Artificial communication and media realism for college admissions
+  venue: 'In F. Fernandez, N. H. Hutchens, R. D. Divaker, V. Miller, & B. H. LaBanc (Eds.), *The Digitized Campus: Artificial Intelligence and Big Data in Higher Education* (Chapter 8). State University of New York Press.'
+  cite: 'Galvez, S. M. N., Lee, J., Alvero, A. J., Stewart, S., Kizilcec, R. F., & Desiderio, A. (2026). Artificial communication and media realism for college admissions. In F. Fernandez, N. H. Hutchens, R. D. Divaker, V. Miller, & B. H. LaBanc (Eds.), *The Digitized Campus: Artificial Intelligence and Big Data in Higher Education* (Chapter 8). State University of New York Press.'
+- type: chapter
+  year: 2025
+  authors: Allen, S., Bardach, L., Jirout, J., Mackey, A., McCoy, D., Pesando, L. M., & Kizilcec, R. F.
+  title: Implementing new technology in educational systems
+  venue: In T. S. Behrend (Ed.), *Human-Technology Partnerships at Work* (pp. 259–283). Cambridge University Press.
+  url: https://doi.org/10.1017/9781009348157
+  cite: 'Allen, S., Bardach, L., Jirout, J., Mackey, A., McCoy, D., Pesando, L. M., & Kizilcec, R. F. (2025). Implementing new technology in educational systems. In T. S. Behrend (Ed.), *Human-Technology Partnerships at Work* (pp. 259–283). Cambridge University Press.'
 - type: chapter
   year: 2024
   authors: Kizilcec, R. F., Shung, D. L., & Sung, J. J.
@@ -1048,12 +1055,6 @@
   venue: In *Artificial Intelligence in Medicine* (pp. 131-140). Academic Press.
   url: https://www.sciencedirect.com/science/article/abs/pii/B9780323950688000108
   cite: 'Kizilcec, R. F., Shung, D. L., & Sung, J. J. (2024). Human-machine interaction: AI-assisted medicine, instead of AI-driven medicine. In *Artificial Intelligence in Medicine* (pp. 131-140). Academic Press.'
-- type: chapter
-  year: forthcoming
-  authors: Alvero, A. J., Kizilcec, R. F., Lee, J., & Munoz-Najar Galvez.
-  title: Perspectives on NLP in College Admissions
-  venue: 'In Frank Fernandez (Ed.), *The Digitized Campus: Artificial Intelligence and Big Data in Higher Education.* SUNY Press.'
-  cite: 'Alvero, A. J., Kizilcec, R. F., Lee, J., & Munoz-Najar Galvez. (forthcoming). Perspectives on NLP in College Admissions. In Frank Fernandez (Ed.), *The Digitized Campus: Artificial Intelligence and Big Data in Higher Education.* SUNY Press.'
 - type: chapter
   year: 2023
   authors: Kizilcec, R. F. & Davis, D.
