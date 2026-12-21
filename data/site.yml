@@ -128,6 +128,8 @@ selected_publications:
 
 news:   # newest first; date as "Mon YYYY"
   - date: Dec 2026
+    text: Two papers accepted at CHI 2027 — Yan Tao's study of whether [written justification reduces uncritical uptake of AI writing suggestions](https://arxiv.org/abs/2609.23936), and Deepak Varuvel Dennison's field study of [how activity format, interaction modality, and language shape learning in dialogue with AI](https://arxiv.org/abs/2610.07483).
+  - date: Dec 2026
     text: Project partner on *Apprentus*, an open, multilingual, and controllable LLM for tutoring led by Tanja Käser (EPFL) with Andrew Lan (UMass Amherst) and Mrinmaya Sachan (ETH Zurich), funded by the Swiss AI Initiative with 200,000 GPU hours.
   - date: Dec 2026
     text: The [National Tutoring Observatory](https://nationaltutoringobservatory.org) begins Phase 2 with three years of new funding from the Gates Foundation and the Chan Zuckerberg Initiative.

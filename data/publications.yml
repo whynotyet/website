@@ -7,25 +7,11 @@
   cite: 'Alvero, A. J., Dennison, D. V., Crespin, A., Kim, H., Regla-Vargas, A., Akerkar, A., McNealy, J., & Kizilcec, R. F. (2026). Generative AI produces and transmits beauty bias. *arXiv preprint* arXiv:2610.22553.'
 - type: preprint
   year: 2026
-  authors: Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A.
-  title: 'From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and engagement'
-  venue: '*arXiv preprint* arXiv:2610.07483.'
-  url: https://arxiv.org/abs/2610.07483
-  cite: 'Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A. (2026). From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and engagement. *arXiv preprint* arXiv:2610.07483.'
-- type: preprint
-  year: 2026
   authors: He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K.
   title: 'Experts rise where LLMs disagree: Using cross-model disagreement to target expert effort in LLM codebook revision for large-scale annotation'
   venue: '*arXiv preprint* arXiv:2609.26926.'
   url: https://arxiv.org/abs/2609.26926
   cite: 'He, Z., Zhou, Z., Vanacore, K., Kizilcec, R. F., & Huang, T.-H. K. (2026). Experts rise where LLMs disagree: Using cross-model disagreement to target expert effort in LLM codebook revision for large-scale annotation. *arXiv preprint* arXiv:2609.26926.'
-- type: preprint
-  year: 2026
-  authors: Tao, Y., Meyer, J., & Kizilcec, R. F.
-  title: 'Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions?'
-  venue: '*arXiv preprint* arXiv:2609.23936.'
-  url: https://arxiv.org/abs/2609.23936
-  cite: 'Tao, Y., Meyer, J., & Kizilcec, R. F. (2026). Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions?. *arXiv preprint* arXiv:2609.23936.'
 - type: preprint
   year: 2026
   authors: Kizilcec, R. F., Vanacore, K., Zhou, Z., Pietrzak, D., Dias, J., Zhang, H., Ahtisham, B., Marland, J., Slama, R., Reich, J., & Koedinger, K.
@@ -470,6 +456,20 @@
   venue: '*Frontiers in Human Neuroscience, 8*(944).'
   pdf: /wp-content/uploads/2013/02/aymerich2014relationship.pdf
   cite: Aymerich-Franch, L., Kizilcec, R. F., & Bailenson, J. N. (2014). The Relationship between Virtual Self Similarity and Social Anxiety. *Frontiers in Human Neuroscience, 8*(944).
+- type: conference
+  year: forthcoming
+  authors: Tao, Y., Meyer, J., & Kizilcec, R. F.
+  title: 'Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions?'
+  venue: In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*
+  url: https://arxiv.org/abs/2609.23936
+  cite: 'Tao, Y., Meyer, J., & Kizilcec, R. F. (forthcoming). Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions? In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*'
+- type: conference
+  year: forthcoming
+  authors: Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A.
+  title: 'From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and participation'
+  venue: In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*
+  url: https://arxiv.org/abs/2610.07483
+  cite: 'Dennison, D. V., Zhang, C., Kizilcec, R. F., & Vashistha, A. (forthcoming). From written response to dialogue with AI: How activity format, interaction modality, and language impact student learning and participation. In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*'
 - type: conference
   year: forthcoming
   authors: Ahtisham, B., Vanacore, K., Napoli, A., Arens, J., Ionova, K., Cohn, C., Salehi, S., & Kizilcec, R. F.
