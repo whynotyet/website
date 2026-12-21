@@ -458,6 +458,12 @@
   cite: Aymerich-Franch, L., Kizilcec, R. F., & Bailenson, J. N. (2014). The Relationship between Virtual Self Similarity and Social Anxiety. *Frontiers in Human Neuroscience, 8*(944).
 - type: conference
   year: forthcoming
+  authors: Feng, S., Pan, W., Gao, Y., Batra, R., Kizilcec, R. F., & Roumen, T. J.
+  title: 'aCADemy: Guided reflection on fabrication-centric CAD decisions through AI'
+  venue: In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*
+  cite: 'Feng, S., Pan, W., Gao, Y., Batra, R., Kizilcec, R. F., & Roumen, T. J. (forthcoming). aCADemy: Guided reflection on fabrication-centric CAD decisions through AI. In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*'
+- type: conference
+  year: forthcoming
   authors: Tao, Y., Meyer, J., & Kizilcec, R. F.
   title: 'Think before you accept: Can written justification reduce uncritical uptake of AI writing suggestions?'
   venue: In *Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI ’27).*
